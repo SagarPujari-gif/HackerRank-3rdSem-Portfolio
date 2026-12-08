@@ -10,9 +10,6 @@
 ## Profile & Badge Verification
 
 - **Public HackerRank Profile:** https://www.hackerrank.com/profile/pujarisagar8758
-- **Achieved Milestone:** 3-Star+ Badge in **Problem Solving** (Python 3)
-
----
 
 ## Problem Set & Complexity Analysis
 
@@ -28,28 +25,6 @@ All five mandatory HackerRank challenges have been solved with 100% test cases p
 
 ---
 
-## Repository Structure
+- **Achieved Milestone:** 3-Star+ Badge in **Problem Solving** (Python 3)
+  <img width="1912" height="1022" alt="Screenshot 2026-12-08 190025" src="https://github.com/user-attachments/assets/cdceb652-26df-4cf8-ae7e-dd2ca7bdf4cf" />
 
-```text
-HackerRank-3rdSem-Portfolio/
-│
-├── Diagonal-Difference/
-│   └── solution.py
-│
-├── Dynamic-Array/
-│   └── solution.py
-│
-├── Time-Conversion/
-│   └── solution.py
-│
-├── Compare-the-Triplets/
-│   └── solution.py
-│
-├── Sparse-Arrays/
-│   └── solution.py
-│
-├── screenshots/
-│   ├── badge.png
-│   └── submissions.png
-│
-└── README.md
